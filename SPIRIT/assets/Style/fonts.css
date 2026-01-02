@@ -1,0 +1,20 @@
+@import url(https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap"rel="stylesheet);
+@font-face {
+    font-family: 'Quicksand';
+    src: url('../Fonts/Quicksand-Bold.ttf');
+    font-weight: 700;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Quicksand';
+    src: url('../Fonts/Quicksand-Medium.ttf');
+    font-weight: 500;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Quicksand';
+    src: url('../Fonts/Quicksand-Regular.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
